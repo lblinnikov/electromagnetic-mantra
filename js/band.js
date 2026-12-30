@@ -109,7 +109,7 @@ let hash = decodeURIComponent(location.hash.slice(1));
 function render() {
   const open = [...document.querySelectorAll("#app details[open]")].map((d) => d.id);
   const v = viewFor(hash);
-  document.title = `${t(v)} · ${t("band")} · Electromagnetic Mantra`;
+  document.title = `${t(v)} · ${t("bandArea")} · Electromagnetic Mantra`;
   document.querySelectorAll("nav a").forEach((a) => a.toggleAttribute("aria-current", a.hash === `#${v}`));
   $("#app").innerHTML = html`${errorBox(errors)}${hasSample({ gigs: all.filter(isGig), rehearsals: all.filter((e) => !isGig(e)), songs, setlists, email: demo }[v]) ? html`<p class="sample-note">${t("sampleNote")}</p>` : ""}${VIEWS[v]()}`;
   open.forEach((id) => { const d = document.getElementById(id); if (d) d.open = true; });

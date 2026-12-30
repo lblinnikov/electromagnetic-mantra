@@ -7,7 +7,7 @@ Static CZ/EN site. Edit the files in `data/` on GitHub and the site updates in a
 ## Pages
 - `index.html`: public, upcoming gigs without band logistics
 - `demo.html`: public, for clubs
-- `band.html`: band area with logistics, rehearsals, setlists, songs and the email to clubs. The home page has a small link to it at the bottom; the page for clubs has none. **It is not protected**: anyone who opens it, or who looks at this repo, can read it until login exists.
+- `band.html`: band area with logistics, rehearsals, setlists, songs and the email to clubs. Both public pages link to it at the top right. **It is not protected**: anyone who opens it, or who looks at this repo, can read it until login exists.
 
 | File | What |
 | --- | --- |

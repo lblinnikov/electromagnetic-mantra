@@ -31,12 +31,13 @@
     <div class="art" aria-hidden="true"><i></i><i></i></div>
     <div class="bar">
       <nav><a href="index.html" data-t="gigs"></a><a href="demo.html" data-t="clubs" aria-current></a></nav>
-      <div class="seg lang" role="group" aria-label="Jazyk / Language"><button data-lang="cs">CZ</button><button data-lang="en">EN</button></div>
+      <div class="bar-end"><a class="to-band" href="band.html" data-t="bandArea"></a><div class="seg lang" role="group" aria-label="Jazyk / Language"><button data-lang="cs">CZ</button><button data-lang="en">EN</button></div></div>
     </div>
     <h1 class="name"><span>Electromagnetic</span> <span>Mantra</span></h1>
   </header>
+  <div class="styles" role="group" aria-labelledby="styles-label"><span id="styles-label" data-t="design"></span>
+    <div class="seg"><button data-style-pick="flyer">Flyer</button><button data-style-pick="acid">Acid</button><button data-style-pick="surf">Surf</button></div></div>
   <main id="app"></main>
-  <footer class="styles" role="group" aria-label="Styl / Style"><button data-style-pick="flyer" aria-label="Flyer" title="Flyer"></button><button data-style-pick="acid" aria-label="Acid" title="Acid"></button><button data-style-pick="surf" aria-label="Surf" title="Surf"></button></footer>
   <script>
     document.querySelectorAll("[data-style-pick]").forEach(function (b, i, all) {
       function mark() { all.forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.stylePick === document.documentElement.dataset.style); }); }

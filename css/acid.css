@@ -18,7 +18,7 @@
   & .count span { background: #ff6a2b; border-radius: 48% 52% 55% 45% / 60% 48% 52% 40%; padding: 16px 20px; }
   & .ev time b, & .k-gig .ev-title { color: #c8ff1e; }
   & .ev time b { font-size: 26px; } & .k-gig .ev-title { font-size: 24px; }
-  & .seg, & .btn { border-radius: 99px; } & .seg { overflow: hidden; }
+  & .seg, & .btn, & .to-band { border-radius: 99px; } & .seg { overflow: hidden; }
 }
 @keyframes drift { to { transform: translate(5%, 3%); } }
 @media (prefers-reduced-motion: reduce) { .art i { animation: none !important; } }

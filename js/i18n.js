@@ -1,7 +1,7 @@
 export const T = {
   cs: {
     songs: "Skladby", clubs: "Pro kluby",
-    nextGig: "Nejbližší koncert", gigs: "Koncerty", moreGigs: "Další koncerty", event: "Akce", bands: "Hrají", band: "Kapela", site: "Veřejný web", rehearsals: "Zkoušky",
+    nextGig: "Nejbližší koncert", gigs: "Koncerty", moreGigs: "Další koncerty", event: "Akce", bands: "Hrají", bandArea: "Zóna kapely", design: "Vzhled", site: "Veřejný web", rehearsals: "Zkoušky",
     gig: "Koncert", rehearsal: "Zkouška", weekly: "Pravidelně", past: "Proběhlo", nothing: "Zatím nic v plánu.",
     today: "dnes", tomorrow: "zítra", days: { one: "za {n} den", few: "za {n} dny", other: "za {n} dní" },
     confirmed: "Potvrzeno", tentative: "Předběžně", cancelled: "Zrušeno", sample: "Ukázka",
@@ -26,7 +26,7 @@ export const T = {
   },
   en: {
     songs: "Songs", clubs: "For clubs",
-    nextGig: "Next gig", gigs: "Gigs", moreGigs: "More gigs", event: "Event", bands: "With", band: "Band", site: "Public site", rehearsals: "Rehearsals",
+    nextGig: "Next gig", gigs: "Gigs", moreGigs: "More gigs", event: "Event", bands: "With", bandArea: "Band area", design: "Design", site: "Public site", rehearsals: "Rehearsals",
     gig: "Gig", rehearsal: "Rehearsal", weekly: "Weekly", past: "Past", nothing: "Nothing planned yet.",
     today: "today", tomorrow: "tomorrow", days: { one: "in {n} day", other: "in {n} days" },
     confirmed: "Confirmed", tentative: "Tentative", cancelled: "Cancelled", sample: "Sample",
