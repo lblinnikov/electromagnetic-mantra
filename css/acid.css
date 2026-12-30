@@ -1,0 +1,24 @@
+/* 2. Liquid acid poster: interference rings and warped lettering */
+[data-style="acid"] {
+  --bg: #35096b; --fg: #f3e9ff; --mut: #c9b0ea; --line: #6d3bb0; --acc: #c8ff1e; --acc-fg: #26044f;
+  --btn: #c8ff1e; --btn-fg: #26044f; --focus: #c8ff1e;
+  --side-bg: #230348; --side-fg: #f3e9ff;
+  --display: "Shrikhand", Georgia, serif; --body: "Hanken Grotesk", system-ui, sans-serif;
+  & .mast { background: #ff3d7f; color: #26044f; padding-bottom: 60px; --fg: #26044f; --bg: #ff3d7f; }
+  /* Two ring sets with offset centres make a real moiré */
+  & .art i { position: absolute; inset: -60%; background: repeating-radial-gradient(circle at 42% 48%, transparent 0 9px, #35096b 10px 18px, transparent 19px); }
+  & .art i + i { background: repeating-radial-gradient(circle at 58% 52%, transparent 0 9px, #ff6a2b 10px 17px, transparent 18px); mix-blend-mode: screen; animation: drift 24s ease-in-out infinite alternate; }
+  & .bar { background: #35096b; color: #f3e9ff; width: 100%; padding: 10px max(16px, (100% - 1040px) / 2); --fg: #f3e9ff; --bg: #35096b; }
+  & .name { color: #c8ff1e; line-height: .95; text-align: center; padding-top: 48px; filter: url(#warp) drop-shadow(0 0 1px #26044f); -webkit-text-stroke: .16em #26044f; paint-order: stroke fill; }
+  & .name span:first-child { font-size: min(10vw, 116px); }
+  & .name span:last-child { font-size: min(17vw, 196px); }
+  & .next { padding-inline: 0; border-bottom: 2px solid var(--line); }
+  & .next-date time, & .next h2, & .tagline { color: #c8ff1e; }
+  & .next-date time { font-size: clamp(64px, 11vw, 124px); }
+  & .count span { background: #ff6a2b; border-radius: 48% 52% 55% 45% / 60% 48% 52% 40%; padding: 16px 20px; }
+  & .ev time b, & .k-gig .ev-title { color: #c8ff1e; }
+  & .ev time b { font-size: 26px; } & .k-gig .ev-title { font-size: 24px; }
+  & .seg, & .btn { border-radius: 99px; } & .seg { overflow: hidden; }
+}
+@keyframes drift { to { transform: translate(5%, 3%); } }
+@media (prefers-reduced-motion: reduce) { .art i { animation: none !important; } }

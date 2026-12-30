@@ -1,0 +1,15 @@
+# ZKOUŠKY / REHEARSALS (public file, no home addresses)
+
+# Every week from "date" on; the site always shows the next 8.
+- repeat: weekly
+  date: 2027-01-03        # first one, a Sunday; this also sets the weekday
+  start: "19:00"
+  place: Týnec
+  skip: []                # cancelled weeks, e.g. [2027-02-14, 2027-04-18]
+  # until: 2027-06-27     # optional last one
+
+# To change just one week, add an entry with that date. It replaces the regular one:
+# - date: 2027-01-10
+#   start: "17:00"
+#   place: Týnec
+#   focus: {cs: "Set pro Vídeň", en: "Set for Vienna"}

@@ -1,0 +1,40 @@
+# KONCERTY / GIGS
+# This file is PUBLIC. No fees, phone numbers, home addresses or private contacts.
+# Text can be one string, or {cs: "...", en: "..."}.
+# Leave out what you don't know yet: the site shows it as "to sort out".
+# The home page shows only: date, venue, city, bands, event, doors, show (or set) time, entry and links.
+# Everything else, and gigs marked tentative, appear only in the band area (band.html).
+# Copy-paste template: see README.md
+
+- date: 2027-04-14
+  status: confirmed       # confirmed / tentative / cancelled
+  venue: Café Carina
+  city: {cs: Vídeň, en: Vienna}
+  map: https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Carina+Josefst%C3%A4dter+Stra%C3%9Fe+84+1080+Wien
+  fb: https://www.facebook.com/events/911407308696507/
+  bands: [The Fabulous Danes]
+  times:
+    show: "20:00"         # start; our own set time goes in "set"
+  event: "Get Your Head Perfumed (Vienna) #4"
+
+- date: 2027-04-16
+  status: confirmed       # confirmed / tentative / cancelled
+  venue: Kamina Boat
+  city: {cs: Praha, en: Prague}
+  bands: [The Fabulous Danes]
+  # fb: add the link here once the event exists, and delete the note below
+  notes: {cs: "Událost na FB zatím není, doplníme.", en: "No FB event yet, to be added."}
+
+- date: 2027-04-29
+  status: confirmed       # confirmed / tentative / cancelled
+  venue: riesa efau, Konzertkeller
+  city: {cs: Drážďany, en: Dresden}
+  map: https://www.google.com/maps/search/?api=1&query=riesa+efau+Adlergasse+14+01067+Dresden
+  fb: https://www.facebook.com/events/28686646891010316/
+  bands: [The Three Blind Mice, DJ Cramér]
+  times:
+    doors: "19:00"
+    show: "20:00"         # first band; our own set time goes in "set"
+  entry: 12–15 €
+  event: "Get Your Head Perfumed #29"
+  notes: {cs: "Pořádá Head Perfume Records", en: "Hosted by Head Perfume Records"}

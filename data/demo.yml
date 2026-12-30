@@ -1,0 +1,45 @@
+# MATERIÁLY PRO KLUBY / MATERIAL FOR CLUBS
+# Shown on demo.html. The email is shown only in the band area (band.html).
+
+sample: true
+tagline: Acid rock'n'roll / surf / garage
+bio:
+  cs: Sem přijde krátké bio kapely.
+  en: The short band bio goes here.
+
+videos: []          # - {title: Song name, url: https://www.youtube.com/watch?v=...}
+photos: []          # - {src: photos/band.jpg, alt: The band on stage, credit: Name}
+setlist: main       # id from songs.yml; the page says "coming soon" until that setlist exists
+
+tech:
+  - {cs: Sem přijdou technické požadavky., en: Technical needs go here.}
+
+email:              # [DEMO] is replaced by the link to demo.html
+  subject:
+    cs: Electromagnetic Mantra – koncert u vás
+    en: Electromagnetic Mantra – playing at your venue
+  body:
+    cs: |
+      Dobrý den,
+
+      jsme Electromagnetic Mantra a hrajeme acid rock'n'roll, surf a garage. Rádi bychom si u vás zahráli.
+
+      Videa, setlist a technické požadavky najdete tady:
+      [DEMO]
+
+      Měli byste volný termín?
+
+      Díky,
+      [JMÉNO A KONTAKT]
+    en: |
+      Hi,
+
+      we are Electromagnetic Mantra and we play acid rock'n'roll, surf and garage. We would love to play at your venue.
+
+      Videos, setlist and technical needs are here:
+      [DEMO]
+
+      Do you have a free date?
+
+      Thanks,
+      [NAME AND CONTACT]

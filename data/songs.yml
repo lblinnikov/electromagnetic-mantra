@@ -1,0 +1,66 @@
+# SETLISTY A SKLADBY / SETLISTS AND SONGS (public file)
+#
+# New setlist: copy a whole block under "setlists:", give it a new id and name,
+# and list the song ids in playing order. Any number of setlists is fine, and one song can be in many.
+# To show it at a gig, put its id in data/gigs.yml:   setlist: dresden-2026
+# The setlist on the page for clubs is chosen in data/demo.yml.
+
+setlists:
+  - id: dresden-2026
+    name: Dresden 2026
+    songs:
+      - intro
+      - animal-happiness
+      - your-nature
+      - narcissism
+      - dream-catcher
+      - storming-heaven
+      - like-a-human
+      - abyss
+      - jack-the-ripper
+      - youre-gonna-miss-me
+      - wheels
+      - malaguena
+
+# Each song needs an id and a title. Optional, add when known:
+#   key: E    tuning: Drop D    bpm: 168    length: "2:40"    status: ready / learning / idea
+#   moises: https://...    youtube: https://...    notes: "..."
+#   chords:
+#     - {part: Verse, play: "E  G  A  E"}
+
+songs:
+  - id: intro
+    title: "Intro (the Tin Turtles)"
+
+  - id: animal-happiness
+    title: "Animal Happiness"
+
+  - id: your-nature
+    title: "Your Nature"
+
+  - id: narcissism
+    title: "Narcissism"
+
+  - id: dream-catcher
+    title: "Dream Catcher"
+
+  - id: storming-heaven
+    title: "Storming Heaven"
+
+  - id: like-a-human
+    title: "Like a Human"
+
+  - id: abyss
+    title: "Abyss"
+
+  - id: jack-the-ripper
+    title: "Jack the Ripper"
+
+  - id: youre-gonna-miss-me
+    title: "You’re Gonna Miss Me"
+
+  - id: wheels
+    title: "Wheels"
+
+  - id: malaguena
+    title: "Malagueña"
