@@ -1,6 +1,6 @@
 // The band area (band.html): logistics, rehearsals, setlists, songs, email to clubs
-import { t, tx, html, extLink, load, errorBox, list, hasSample, badge, isDate, today, fmt, dayMonth, countdown, secs, mmss, copy, setupLang, lang } from "./shared.js";
-import { readEvents, isGig, names, GEAR, gear, badges, sub, rowTitle, linkTo, saveIcs } from "./events.js";
+import { t, tx, html, extLink, load, errorBox, list, hasSample, badge, isDate, today, fmt, dayMonth, countdown, secs, mmss, copy, setupLang, lang } from "./shared.js?v=5";
+import { readEvents, isGig, names, GEAR, gear, badges, sub, rowTitle, linkTo, saveIcs } from "./events.js?v=5";
 
 const $ = (s) => document.querySelector(s);
 const [gigsR, rehR, songsR, demoR] = await Promise.all([load("gigs"), load("rehearsals"), load("songs"), load("demo")]);

@@ -1,4 +1,4 @@
-import { t, tx, html, load, errorBox, list, badge, setupLang, url } from "./shared.js";
+import { t, tx, html, load, errorBox, list, badge, setupLang, url } from "./shared.js?v=5";
 const [demoR, songsR] = await Promise.all([load("demo"), load("songs")]);
 const d = demoR.data ?? {}, errors = [...demoR.errors, ...songsR.errors];
 const ytId = (u) => /(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/.exec(u ?? "")?.[1];

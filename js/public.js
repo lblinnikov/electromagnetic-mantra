@@ -1,6 +1,6 @@
 // The public home page: gigs, with only what fans should see
-import { t, tx, html, extLink, load, errorBox, hasSample, today, fmt, dayMonth, countdown, setupLang } from "./shared.js";
-import { readEvents, title, names, badges, sub, saveIcs } from "./events.js";
+import { t, tx, html, extLink, load, errorBox, hasSample, today, fmt, dayMonth, countdown, setupLang } from "./shared.js?v=5";
+import { readEvents, title, names, badges, sub, saveIcs } from "./events.js?v=5";
 
 const res = await load("gigs"), errors = [...res.errors];
 // Tentative gigs stay in the band area until they are confirmed

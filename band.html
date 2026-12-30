@@ -20,10 +20,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Hanken+Grotesk:wght@400;600;800&family=Jost:wght@400;500;700&family=League+Gothic&family=Sansita+Swashed:wght@800&family=Shrikhand&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/flyer.css">
-  <link rel="stylesheet" href="css/acid.css">
-  <link rel="stylesheet" href="css/surf.css">
+  <link rel="stylesheet" href="css/base.css?v=5">
+  <link rel="stylesheet" href="css/flyer.css?v=5">
+  <link rel="stylesheet" href="css/acid.css?v=5">
+  <link rel="stylesheet" href="css/surf.css?v=5">
 </head>
 <body>
   <div class="hub">
@@ -32,10 +32,10 @@
     <nav><a href="#gigs" data-t="gigs"></a><a href="#rehearsals" data-t="rehearsals"></a><a href="#setlists" data-t="setlists"></a><a href="#songs" data-t="songs"></a><a href="#email" data-t="email"></a></nav>
     <div class="side-foot"><div class="seg lang" role="group" aria-label="Jazyk / Language"><button data-lang="cs">CZ</button><button data-lang="en">EN</button></div><a href="index.html" data-t="site"></a></div>
   </header>
-  <div>
-  <div class="styles" role="group" aria-labelledby="styles-label"><span id="styles-label" data-t="design"></span>
-    <div class="seg"><button data-style-pick="flyer">Flyer</button><button data-style-pick="acid">Acid</button><button data-style-pick="surf">Surf</button></div></div>
+  <div class="hub-main">
   <main id="app"></main>
+  <section class="styles" aria-labelledby="styles-label"><h2 id="styles-label" data-t="design"></h2>
+    <div class="picks"><button class="pick-flyer" data-style-pick="flyer">Flyer</button><button class="pick-acid" data-style-pick="acid">Acid</button><button class="pick-surf" data-style-pick="surf">Surf</button></div></section>
   </div>
   </div>
   <script>
@@ -45,7 +45,7 @@
       mark();
     });
   </script>
-  <script src="vendor/js-yaml.min.js"></script>
-  <script type="module" src="js/band.js"></script>
+  <script src="vendor/js-yaml.min.js?v=5"></script>
+  <script type="module" src="js/band.js?v=5"></script>
 </body>
 </html>

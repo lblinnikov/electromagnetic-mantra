@@ -1,6 +1,6 @@
 // Gigs and rehearsals: loading and helpers used by both the public site and the band area
-import { t, tx, html, list, badge, isDate, today } from "./shared.js";
-import { buildIcs, download } from "./ics.js";
+import { t, tx, html, list, badge, isDate, today } from "./shared.js?v=5";
+import { buildIcs, download } from "./ics.js?v=5";
 
 function parse(res, kind, f, errors) {
   if (!res.data) return [];

@@ -1,4 +1,4 @@
-import { T } from "./i18n.js";
+import { T } from "./i18n.js?v=5";
 
 /* ───── Language ───── */
 export const lang = () => (document.documentElement.lang === "en" ? "en" : "cs");

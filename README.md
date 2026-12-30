@@ -76,5 +76,8 @@ In `data/songs.yml`, copy a whole block under `setlists:`, change the `id` and `
 
 New songs also go under `songs:` with an `id` and `title`. To attach a setlist to a gig, add `setlist: prague-2027` to that gig in `data/gigs.yml`.
 
+## After changing css or js
+Raise the `?v=` number everywhere (all html files and the imports in `js/`), so browsers never mix old and new files. Not needed for `data/`.
+
 ## Run locally
 `python3 -m http.server 8137`, then open http://localhost:8137
